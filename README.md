@@ -1,4 +1,6 @@
-# 一人生意挖掘 / yiren-shengyi-wajue
+[English](./README.en.md) | [Français](./README.fr.md)
+
+# 一人生意挖掘 / Solo Business Discovery
 
 一个 Claude Skill，帮个人创作者、副业者挖出"一个人能做的生意"。
 
@@ -35,10 +37,20 @@
 
 ## 怎么安装使用
 
-1. 下载本仓库里的 [`yiren-shengyi-wajue.skill`](./yiren-shengyi-wajue.skill) 文件
+1. 下载本仓库里的 [`Solo-Business-Discovery.skill`](./Solo-Business-Discovery.skill) 文件
 2. 在 Claude 中打开这个文件，会出现 **Save skill** 按钮，点击即可安装到你的账号
 3. 安装后，正常跟 Claude 聊你的定位问题（比如"我不知道自己适合做什么内容"），Claude 会自动识别并调用这个 skill 开始诊断流程
 
 也可以直接查看 [`SKILL.md`](./SKILL.md) 原始文件，了解完整的规则和流程设计。
 
+---
 
+## 关于这个项目
+
+「一人生意挖掘」是 [Prompt All You Need](#) 的第一个公开 skill，后续会陆续开源更多方法论沉淀下来的 skill。
+
+如果你在使用中有反馈或改进建议，欢迎提 Issue。
+
+---
+
+*License: 待定*
